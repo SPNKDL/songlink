@@ -121,12 +121,36 @@ Press **Play preview** on a created Songlink page to open the mini player with c
   </tr>
 </table>
 
+### Track details, metadata, and Track insights
+
+The created Songlink page includes a **Track details** section and a **Track insights** section, so you can review the song's metadata and audio profile before opening a streaming platform.
+
+Track details can show the album, artist, duration, genre, release date, ISRC, label, copyright, and Spotify plays. Track insights can show key, tempo, time signature, popularity, and feature bars for acousticness, danceability, energy, instrumentalness, liveness, speechiness, valence, and loudness.
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/songlink-track-details-desktop.png" alt="SPNKDL Songlink Track details and Track insights sections on desktop showing album, artist, duration, genre, release date, ISRC, label, copyright, Spotify plays, key, tempo, popularity, and audio features" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-track-details-mobile-iphone-18-pro-max.png" alt="SPNKDL Songlink Track details and metadata section on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Track details and Track insights on desktop</td>
+    <td align="center">Track details on mobile</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="screenshots/songlink-track-insights-mobile-iphone-18-pro-max.png" alt="SPNKDL Songlink Track insights section on mobile showing key, tempo, time, popularity, and audio feature bars" width="30%" />
+</p>
+<p align="center">Track insights on mobile</p>
+
 ## Features
 
 - **Search for songs or paste music links:** find a track by name or paste a public music link.
 - **Match recordings across platforms:** find matching versions of the same recording on supported streaming services.
 - **One shareable page:** send a single SPNKDL Songlink link instead of multiple app links.
 - **Play preview:** press Play preview on a created Songlink page to hear a short clip in a mini player with cover art, title, artist, progress, pause and resume controls, and a close button when a preview is available.
+- **Track details and metadata:** view album, artist, duration, genre, release date, ISRC, label, copyright, and Spotify plays when available.
+- **Track insights:** view key, tempo, time signature, popularity, and audio feature bars for acousticness, danceability, energy, instrumentalness, liveness, speechiness, valence, and loudness when available.
 - **Copy individual platform links:** copy the link for any specific streaming service.
 - **Platform support includes:**
   - Spotify
@@ -191,7 +215,7 @@ Press **Play preview** on a created Songlink page to open the mini player with c
 2. Search for a song by name or paste a public music link or ISRC.
 3. Choose the matching version from the search results. SPNKDL starts matching the recording across platforms.
 4. Wait while the page shows **Matching across platforms** and builds your Songlink page.
-5. Review the matching platforms and versions on the created page.
+5. Review the matching platforms, Track details, and Track insights on the created page.
 6. Press **Play preview** to hear a short clip in the mini player when a preview is available. You can pause, resume, move the progress bar, or close the player.
 7. Copy the full Songlink page with **Share**, or use **Copy** next to any platform to copy that individual link.
 8. Share your SPNKDL Songlink page with friends or use the link in the app you prefer.
@@ -202,6 +226,7 @@ Press **Play preview** on a created Songlink page to open the mini player with c
 - **Cross-platform discovery:** see where a song is available across different services.
 - **Easy sharing:** copy one page instead of sending several links.
 - **Preview before you open:** hear a short clip on the Songlink page before switching to a streaming service.
+- **Metadata and insights:** review track details and Track insights on the same page as the platform links.
 - **No app switching:** find platform links in the browser without installing anything.
 - **Clean experience:** free, ad-free, and no account required.
 
@@ -221,6 +246,9 @@ Supported services include Spotify, Apple Music, YouTube, YouTube Music, Amazon 
 
 **Can I preview the song before opening a streaming platform?**
 Yes. On the created Songlink page, press Play preview to open a mini player with cover art, title, artist, progress, pause and resume controls, and a close button. Preview availability depends on the track and region.
+
+**What do Track details and Track insights show?**
+Track details show song metadata such as album, artist, duration, genre, release date, ISRC, label, copyright, and Spotify plays when available. Track insights show key, tempo, time signature, popularity, and audio feature bars such as acousticness, danceability, energy, instrumentalness, liveness, speechiness, valence, and loudness when available.
 
 **Do I need a Spotify or streaming account?**
 You do not need an account to use SPNKDL Songlink. Opening the destination streaming links may require an account on that platform.
