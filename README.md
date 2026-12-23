@@ -42,7 +42,7 @@ Important: SPNKDL Songlink is a music discovery and link-conversion tool. It is 
 
 ## Screenshots
 
-These screenshots show the live SPNKDL Songlink tool on desktop and mobile, including song search, matching across platforms, and the created Songlink page. Mobile screenshots use an iPhone 18 Pro Max screen size.
+These screenshots show the live SPNKDL Songlink tool on desktop and mobile, including song search, matching across platforms, and the created Songlink page.
 
 ### Desktop and mobile homepage
 
