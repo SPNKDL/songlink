@@ -10,6 +10,8 @@ Hi, I'm the developer behind SPNKDL. I built SPNKDL Songlink as a simple way to 
 
 Instead of sending a link that only works in one app, SPNKDL Songlink creates one shareable page with links to the same song across supported platforms.
 
+SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
+
 Important: SPNKDL Songlink is a music discovery and link-conversion tool. It is not a music downloader.
 
 ## Features
@@ -87,5 +89,6 @@ SPNKDL is an independent project and is not affiliated with, endorsed by, or spo
 - SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/)
 - SPNKDL Spotify Downloader: [https://spnkdl.qd.je/spotify-downloader/](https://spnkdl.qd.je/spotify-downloader/)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
+- Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
 Built independently. Free, ad-free, and made for the browser.
