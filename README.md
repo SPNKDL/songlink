@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je/songlink/"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
+  <a href="https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=songlink"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
 </p>
 
 <h1 align="center">SPNKDL Songlink - One Song, Every Platform</h1>
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je/songlink/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2Fsonglink%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL Songlink website status" /></a>
+  <a href="https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=songlink"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2Fsonglink%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL Songlink website status" /></a>
   <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
   <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko--fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
 </p>
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je/songlink/"><strong>Try SPNKDL Songlink</strong></a> | <a href="https://spnkdl.qd.je/">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/spotify-downloader/">SPNKDL Spotify Downloader</a>
+  <a href="https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=songlink"><strong>Try SPNKDL Songlink</strong></a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=songlink">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/spotify-downloader/?utm_source=github&utm_medium=repo&utm_campaign=songlink">SPNKDL Spotify Downloader</a>
 </p>
 
 ## About SPNKDL Songlink
@@ -44,7 +44,7 @@ SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with n
 
 I originally created SPNKDL for personal use, and I decided to share it publicly in case it helps you too. I built it specifically as a web-based, online tool for people who do not want to install software or run a GitHub repository on their computer, or who do not have a computer and want to use a website directly on their phone or tablet. It is made for people on the go who want a clean way to find and share music links without ads, installations, or extra software. SPNKDL is free to use and public for everyone. I hope it helps you.
 
-If SPNKDL has helped you, please consider supporting us on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/). Donations are optional and never required. They help cover the server, database, bandwidth, and infrastructure costs that keep SPNKDL online and running. Every contribution helps keep the site free, ad-free, and accessible for everyone, and everyone gets the same access whether they donate or not. Together, we can keep these tools free for everyone. Thank you for using SPNKDL. 🫶
+If SPNKDL has helped you, please consider supporting us on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/?utm_source=github&utm_medium=repo&utm_campaign=songlink). Donations are optional and never required. They help cover the server, database, bandwidth, and infrastructure costs that keep SPNKDL online and running. Every contribution helps keep the site free, ad-free, and accessible for everyone, and everyone gets the same access whether they donate or not. Together, we can keep these tools free for everyone. Thank you for using SPNKDL. 🫶
 
 Important: SPNKDL Songlink is a music discovery and link-conversion tool. It is not a music downloader.
 
@@ -206,7 +206,7 @@ Track details can show the album, artist, duration, genre, release date, ISRC, l
 
 ## How to use SPNKDL Songlink
 
-1. Open [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/).
+1. Open [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=songlink).
 2. Search for a song by name or paste a public music link or ISRC.
 3. Choose the matching version from the search results. SPNKDL starts matching the recording across platforms.
 4. Wait while the page shows **Matching across platforms** and builds your Songlink page.
@@ -264,9 +264,9 @@ SPNKDL is an independent project and is not affiliated with, endorsed by, or spo
 
 ## Links
 
-- SPNKDL Songlink: [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/)
-- SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/)
-- SPNKDL Spotify Downloader: [https://spnkdl.qd.je/spotify-downloader/](https://spnkdl.qd.je/spotify-downloader/)
+- SPNKDL Songlink: [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=songlink)
+- SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=songlink)
+- SPNKDL Spotify Downloader: [https://spnkdl.qd.je/spotify-downloader/](https://spnkdl.qd.je/spotify-downloader/?utm_source=github&utm_medium=repo&utm_campaign=songlink)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
 - Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
