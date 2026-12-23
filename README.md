@@ -1,0 +1,91 @@
+# SPNKDL Songlink - One Song, Every Platform
+
+**Free, ad-free, browser-based music link converter. Search for a song or paste a music link to find the same recording across streaming platforms. No account, no installation, no subscription.**
+
+[Try SPNKDL Songlink](https://spnkdl.qd.je/songlink/) | [SPNKDL Home](https://spnkdl.qd.je/) | [SPNKDL Spotify Downloader](https://spnkdl.qd.je/spotify-downloader/)
+
+## About SPNKDL Songlink
+
+Hi, I'm the developer behind SPNKDL. I built SPNKDL Songlink as a simple way to solve a frustrating problem: sharing a song with someone who uses a different music streaming service.
+
+Instead of sending a link that only works in one app, SPNKDL Songlink creates one shareable page with links to the same song across supported platforms.
+
+Important: SPNKDL Songlink is a music discovery and link-conversion tool. It is not a music downloader.
+
+## Features
+
+- **Search for songs or paste music links:** find a track by name or paste a public music link.
+- **Match recordings across platforms:** find matching versions of the same recording on supported streaming services.
+- **One shareable page:** send a single SPNKDL Songlink link instead of multiple app links.
+- **Copy individual platform links:** copy the link for any specific streaming service.
+- **Platform support includes:**
+  - Spotify
+  - Apple Music
+  - YouTube
+  - YouTube Music
+  - Amazon Music
+  - Deezer
+  - TIDAL
+  - SoundCloud
+  - Qobuz
+  - More supported services when available
+- **No account required:** works without signing in to SPNKDL.
+- **No installation:** works in modern browsers on mobile and desktop.
+- **Free and ad-free:** no ads, subscriptions, or forced sign-ups.
+- **Clear purpose:** music discovery and sharing only, not downloading or streaming audio.
+
+## How to use SPNKDL Songlink
+
+1. Open [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/).
+2. Search for a song or paste a public music link.
+3. Review the matching platforms and versions.
+4. Copy the individual platform links you need.
+5. Share your SPNKDL Songlink page with friends or use the link in the app you prefer.
+
+## Why use SPNKDL Songlink?
+
+- **One link for everyone:** friends can open the song in the streaming service they already use.
+- **Cross-platform discovery:** see where a song is available across different services.
+- **Easy sharing:** copy one page instead of sending several links.
+- **No app switching:** find platform links in the browser without installing anything.
+- **Clean experience:** free, ad-free, and no account required.
+
+## FAQ
+
+**Is SPNKDL Songlink free?**
+Yes. It is free, ad-free, and does not require an account.
+
+**Does SPNKDL Songlink download music?**
+No. SPNKDL Songlink is a music discovery and link-conversion tool. It helps you find and share the same song across streaming platforms. It is not a music downloader.
+
+**How do I use it?**
+Search for a song or paste a public music link, then view the available platform matches and share the page or copy individual links.
+
+**What platforms are supported?**
+Supported services include Spotify, Apple Music, YouTube, YouTube Music, Amazon Music, Deezer, TIDAL, SoundCloud, Qobuz, and more when available.
+
+**Do I need a Spotify or streaming account?**
+You do not need an account to use SPNKDL Songlink. Opening the destination streaming links may require an account on that platform.
+
+**What if a song is not found?**
+Match availability depends on the song, region, platform catalog, and available metadata. Some tracks may have fewer matching platforms or may not be available in every region.
+
+**Is the SPNKDL source code in this repository?**
+No. This repository is the public guide and feature overview for the hosted SPNKDL Songlink tool. It does not contain source code.
+
+## Privacy, safety, and legal
+
+SPNKDL is an independent project and is not affiliated with, endorsed by, or sponsored by Spotify, Apple, Google, YouTube, Amazon, Deezer, TIDAL, SoundCloud, Qobuz, or any other third-party platform. All trademarks and copyrights belong to their respective owners.
+
+- [Privacy Policy](https://spnkdl.qd.je/privacy/)
+- [Terms of Use](https://spnkdl.qd.je/terms/)
+- [Copyright and Takedowns](https://spnkdl.qd.je/dmca/)
+
+## Links
+
+- SPNKDL Songlink: [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/)
+- SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/)
+- SPNKDL Spotify Downloader: [https://spnkdl.qd.je/spotify-downloader/](https://spnkdl.qd.je/spotify-downloader/)
+- Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
+
+Built independently. Free, ad-free, and made for the browser.
