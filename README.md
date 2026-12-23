@@ -106,11 +106,27 @@ These screenshots show the live SPNKDL Songlink tool on desktop and mobile, incl
 
 The created page shows the song artwork, track details, a play preview button, a share button, and platform buttons with individual copy controls.
 
+### Song preview player
+
+Press **Play preview** on a created Songlink page to open the mini player with cover art, title, artist, playback progress, pause and resume controls, and a close button.
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/songlink-preview-desktop.png" alt="SPNKDL Songlink created page on desktop with the song preview mini player open and playing" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-preview-mobile-iphone-18-pro-max.png" alt="SPNKDL Songlink created page on mobile with the song preview mini player open and playing" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Song preview player on desktop</td>
+    <td align="center">Song preview player on mobile</td>
+  </tr>
+</table>
+
 ## Features
 
 - **Search for songs or paste music links:** find a track by name or paste a public music link.
 - **Match recordings across platforms:** find matching versions of the same recording on supported streaming services.
 - **One shareable page:** send a single SPNKDL Songlink link instead of multiple app links.
+- **Play preview:** press Play preview on a created Songlink page to hear a short clip in a mini player with cover art, title, artist, progress, pause and resume controls, and a close button when a preview is available.
 - **Copy individual platform links:** copy the link for any specific streaming service.
 - **Platform support includes:**
   - Spotify
@@ -176,14 +192,16 @@ The created page shows the song artwork, track details, a play preview button, a
 3. Choose the matching version from the search results. SPNKDL starts matching the recording across platforms.
 4. Wait while the page shows **Matching across platforms** and builds your Songlink page.
 5. Review the matching platforms and versions on the created page.
-6. Copy the full Songlink page with **Share**, or use **Copy** next to any platform to copy that individual link.
-7. Share your SPNKDL Songlink page with friends or use the link in the app you prefer.
+6. Press **Play preview** to hear a short clip in the mini player when a preview is available. You can pause, resume, move the progress bar, or close the player.
+7. Copy the full Songlink page with **Share**, or use **Copy** next to any platform to copy that individual link.
+8. Share your SPNKDL Songlink page with friends or use the link in the app you prefer.
 
 ## Why use SPNKDL Songlink?
 
 - **One link for everyone:** friends can open the song in the streaming service they already use.
 - **Cross-platform discovery:** see where a song is available across different services.
 - **Easy sharing:** copy one page instead of sending several links.
+- **Preview before you open:** hear a short clip on the Songlink page before switching to a streaming service.
 - **No app switching:** find platform links in the browser without installing anything.
 - **Clean experience:** free, ad-free, and no account required.
 
@@ -200,6 +218,9 @@ Search for a song or paste a public music link, then view the available platform
 
 **What platforms are supported?**
 Supported services include Spotify, Apple Music, YouTube, YouTube Music, Amazon Music, Deezer, TIDAL, SoundCloud, Qobuz, and more when available.
+
+**Can I preview the song before opening a streaming platform?**
+Yes. On the created Songlink page, press Play preview to open a mini player with cover art, title, artist, progress, pause and resume controls, and a close button. Preview availability depends on the track and region.
 
 **Do I need a Spotify or streaming account?**
 You do not need an account to use SPNKDL Songlink. Opening the destination streaming links may require an account on that platform.
