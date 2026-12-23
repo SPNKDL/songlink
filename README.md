@@ -217,4 +217,9 @@ SPNKDL is an independent project and is not affiliated with, endorsed by, or spo
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
 - Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
+## Other SPNKDL GitHub repos
+
+- [SPNKDL YouTube Downloader on GitHub](https://github.com/spnkrn/youtube-downloader)
+- [SPNKDL Spotify Downloader on GitHub](https://github.com/spnkrn/spotify-downloader)
+
 Built independently. Free, ad-free, and made for the browser.
