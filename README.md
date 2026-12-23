@@ -1,8 +1,31 @@
-# SPNKDL Songlink - One Song, Every Platform
+<p align="center">
+  <img src="assets/banner.png" alt="SPNKDL banner" width="100%" />
+</p>
 
-**Free, ad-free, browser-based music link converter. Search for a song or paste a music link to find the same recording across streaming platforms. No account, no installation, no subscription.**
+<p align="center">
+  <a href="https://spnkdl.qd.je/songlink/"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
+</p>
 
-[Try SPNKDL Songlink](https://spnkdl.qd.je/songlink/) | [SPNKDL Home](https://spnkdl.qd.je/) | [SPNKDL Spotify Downloader](https://spnkdl.qd.je/spotify-downloader/)
+<h1 align="center">SPNKDL Songlink - One Song, Every Platform</h1>
+
+<p align="center">
+  <strong>Free, ad-free, browser-based music link converter. Search for a song or paste a music link to find the same recording across streaming platforms. No account, no installation, no subscription.</strong>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
+  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko-fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-based-online-111111?style=for-the-badge" alt="Web-based online tool" />
+  <img src="https://img.shields.io/badge/Free-Ad--free-FF6B00?style=for-the-badge" alt="Free and ad-free" />
+  <img src="https://img.shields.io/badge/No%20sign--up-No%20install-111111?style=for-the-badge" alt="No sign-up or install" />
+</p>
+
+<p align="center">
+  <a href="https://spnkdl.qd.je/songlink/"><strong>Try SPNKDL Songlink</strong></a> | <a href="https://spnkdl.qd.je/">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/spotify-downloader/">SPNKDL Spotify Downloader</a>
+</p>
 
 ## About SPNKDL Songlink
 
@@ -13,6 +36,64 @@ Instead of sending a link that only works in one app, SPNKDL Songlink creates on
 SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
 
 Important: SPNKDL Songlink is a music discovery and link-conversion tool. It is not a music downloader.
+
+## Screenshots
+
+These screenshots show the live SPNKDL Songlink tool on desktop and mobile, including song search, matching across platforms, and the created Songlink page.
+
+### Desktop and mobile homepage
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/songlink-desktop.png" alt="SPNKDL Songlink homepage on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile.png" alt="SPNKDL Songlink homepage on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Desktop homepage</td>
+    <td align="center">Mobile homepage</td>
+  </tr>
+</table>
+
+### Search for a song
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/songlink-search.png" alt="Searching for a song inside SPNKDL Songlink on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-search.png" alt="Searching for a song inside SPNKDL Songlink on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Song search results on desktop</td>
+    <td align="center">Song search results on mobile</td>
+  </tr>
+</table>
+
+### Matching across platforms
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/songlink-fetching.png" alt="SPNKDL Songlink matching a song across music platforms on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-fetching.png" alt="SPNKDL Songlink matching a song across music platforms on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Matching across platforms on desktop</td>
+    <td align="center">Matching across platforms on mobile</td>
+  </tr>
+</table>
+
+### Created Songlink page
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/songlink-result.png" alt="SPNKDL Songlink result page showing the song across 15 platforms with copy buttons" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-result.png" alt="SPNKDL Songlink result page on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Created Songlink page on desktop</td>
+    <td align="center">Created Songlink page on mobile</td>
+  </tr>
+</table>
+
+The created page shows the song artwork, track details, a play preview button, a share button, and platform buttons with individual copy controls.
 
 ## Features
 
@@ -36,13 +117,56 @@ Important: SPNKDL Songlink is a music discovery and link-conversion tool. It is 
 - **Free and ad-free:** no ads, subscriptions, or forced sign-ups.
 - **Clear purpose:** music discovery and sharing only, not downloading or streaming audio.
 
+## Supported platforms
+
+<table>
+  <tr>
+    <td><img src="assets/platforms/spotify.svg" alt="Spotify logo" width="20" /> Spotify</td>
+    <td><img src="assets/platforms/apple-music.svg" alt="Apple Music logo" width="20" /> Apple Music</td>
+    <td><img src="assets/platforms/youtube-music.svg" alt="YouTube Music logo" width="20" /> YouTube Music</td>
+    <td><img src="assets/platforms/youtube.svg" alt="YouTube logo" width="20" /> YouTube</td>
+  </tr>
+  <tr>
+    <td><img src="assets/platforms/amazon.svg" alt="Amazon Music logo" width="20" /> Amazon Music</td>
+    <td><img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="20" /> SoundCloud</td>
+    <td><img src="assets/platforms/deezer.svg" alt="Deezer logo" width="20" /> Deezer</td>
+    <td><img src="assets/platforms/tidal.svg" alt="TIDAL logo" width="20" /> TIDAL</td>
+  </tr>
+  <tr>
+    <td><img src="assets/platforms/qobuz.svg" alt="Qobuz logo" width="20" /> Qobuz</td>
+    <td><img src="assets/platforms/anghami.svg" alt="Anghami logo" width="20" /> Anghami</td>
+    <td><img src="assets/platforms/shazam.svg" alt="Shazam logo" width="20" /> Shazam</td>
+    <td><img src="assets/platforms/audiomack.svg" alt="Audiomack logo" width="20" /> Audiomack</td>
+  </tr>
+  <tr>
+    <td><img src="assets/platforms/bandcamp.svg" alt="Bandcamp logo" width="20" /> Bandcamp</td>
+    <td><img src="assets/platforms/pandora.svg" alt="Pandora logo" width="20" /> Pandora</td>
+    <td><img src="assets/platforms/napster.svg" alt="Napster logo" width="20" /> Napster</td>
+    <td><img src="assets/platforms/yandex-music.png" alt="Yandex Music logo" width="20" /> Yandex Music</td>
+  </tr>
+  <tr>
+    <td><img src="assets/platforms/boomplay.png" alt="Boomplay logo" width="20" /> Boomplay</td>
+    <td><img src="assets/platforms/jiosaavn.png" alt="JioSaavn logo" width="20" /> JioSaavn</td>
+    <td><img src="assets/platforms/beatport.svg" alt="Beatport logo" width="20" /> Beatport</td>
+    <td><img src="assets/platforms/tiktok.svg" alt="TikTok logo" width="20" /> TikTok</td>
+  </tr>
+  <tr>
+    <td><img src="assets/platforms/instagram.svg" alt="Instagram logo" width="20" /> Instagram</td>
+    <td>Amazon Store</td>
+    <td>1001Tracklists</td>
+    <td>More when available</td>
+  </tr>
+</table>
+
 ## How to use SPNKDL Songlink
 
 1. Open [https://spnkdl.qd.je/songlink/](https://spnkdl.qd.je/songlink/).
-2. Search for a song or paste a public music link.
-3. Review the matching platforms and versions.
-4. Copy the individual platform links you need.
-5. Share your SPNKDL Songlink page with friends or use the link in the app you prefer.
+2. Search for a song by name or paste a public music link or ISRC.
+3. Choose the matching version from the search results. SPNKDL starts matching the recording across platforms.
+4. Wait while the page shows **Matching across platforms** and builds your Songlink page.
+5. Review the matching platforms and versions on the created page.
+6. Copy the full Songlink page with **Share**, or use **Copy** next to any platform to copy that individual link.
+7. Share your SPNKDL Songlink page with friends or use the link in the app you prefer.
 
 ## Why use SPNKDL Songlink?
 
