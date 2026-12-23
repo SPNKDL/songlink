@@ -219,7 +219,7 @@ SPNKDL is an independent project and is not affiliated with, endorsed by, or spo
 
 ## Other SPNKDL GitHub repos
 
-- [SPNKDL YouTube Downloader on GitHub](https://github.com/spnkrn/youtube-downloader)
-- [SPNKDL Spotify Downloader on GitHub](https://github.com/spnkrn/spotify-downloader)
+- [SPNKDL YouTube Downloader on GitHub](https://github.com/SPNKDL/youtube-downloader)
+- [SPNKDL Spotify Downloader on GitHub](https://github.com/SPNKDL/spotify-downloader)
 
 Built independently. Free, ad-free, and made for the browser.
