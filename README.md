@@ -48,7 +48,7 @@ These screenshots show the live SPNKDL Songlink tool on desktop and mobile, incl
 <table>
   <tr>
     <td width="70%"><img src="screenshots/songlink-desktop.png" alt="SPNKDL Songlink homepage on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/songlink-mobile.png" alt="SPNKDL Songlink homepage on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-iphone-18-pro-max.png" alt="SPNKDL Songlink homepage on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Desktop homepage</td>
@@ -61,7 +61,7 @@ These screenshots show the live SPNKDL Songlink tool on desktop and mobile, incl
 <table>
   <tr>
     <td width="70%"><img src="screenshots/songlink-search.png" alt="Searching for a song inside SPNKDL Songlink on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/songlink-mobile-search.png" alt="Searching for a song inside SPNKDL Songlink on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-search-iphone-18-pro-max.png" alt="Searching for a song inside SPNKDL Songlink on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Song search results on desktop</td>
@@ -74,7 +74,7 @@ These screenshots show the live SPNKDL Songlink tool on desktop and mobile, incl
 <table>
   <tr>
     <td width="70%"><img src="screenshots/songlink-fetching.png" alt="SPNKDL Songlink matching a song across music platforms on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/songlink-mobile-fetching.png" alt="SPNKDL Songlink matching a song across music platforms on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-fetching-iphone-18-pro-max.png" alt="SPNKDL Songlink matching a song across music platforms on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Matching across platforms on desktop</td>
@@ -87,7 +87,7 @@ These screenshots show the live SPNKDL Songlink tool on desktop and mobile, incl
 <table>
   <tr>
     <td width="70%"><img src="screenshots/songlink-result.png" alt="SPNKDL Songlink result page showing the song across 15 platforms with copy buttons" width="100%" /></td>
-    <td width="30%"><img src="screenshots/songlink-mobile-result.png" alt="SPNKDL Songlink result page on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-mobile-result-iphone-18-pro-max.png" alt="SPNKDL Songlink result page on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Created Songlink page on desktop</td>
