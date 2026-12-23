@@ -176,7 +176,7 @@ Track details can show the album, artist, duration, genre, release date, ISRC, l
     <td><img src="assets/platforms/amazon.svg" alt="Amazon Music logo" width="20" /> Amazon Music</td>
     <td><img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="20" /> SoundCloud</td>
     <td><img src="assets/platforms/deezer.svg" alt="Deezer logo" width="20" /> Deezer</td>
-    <td><img src="assets/platforms/tidal.svg" alt="TIDAL logo" width="20" /> TIDAL</td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/platforms/tidal-white.svg" /><img src="assets/platforms/tidal.svg" alt="TIDAL logo" width="20" /></picture> TIDAL</td>
   </tr>
   <tr>
     <td><img src="assets/platforms/qobuz.svg" alt="Qobuz logo" width="20" /> Qobuz</td>
