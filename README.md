@@ -129,19 +129,14 @@ Track details can show the album, artist, duration, genre, release date, ISRC, l
 
 <table>
   <tr>
-    <td width="70%"><img src="screenshots/songlink-track-details-desktop.png" alt="SPNKDL Songlink Track details and Track insights sections on desktop showing album, artist, duration, genre, release date, ISRC, label, copyright, Spotify plays, key, tempo, popularity, and audio features" width="100%" /></td>
-    <td width="30%"><img src="screenshots/songlink-track-details-mobile-iphone-18-pro-max.png" alt="SPNKDL Songlink Track details and metadata section on mobile" width="100%" /></td>
+    <td width="70%"><img src="screenshots/songlink-created-page-long-desktop.png" alt="Long SPNKDL Songlink page on desktop showing the artwork, all 15 platforms, Track details, and Track insights" width="100%" /></td>
+    <td width="30%"><img src="screenshots/songlink-created-page-long-mobile-iphone-18-pro-max.png" alt="Long SPNKDL Songlink page on mobile showing the artwork, all 15 platforms, Track details, and Track insights" width="100%" /></td>
   </tr>
   <tr>
-    <td align="center">Track details and Track insights on desktop</td>
-    <td align="center">Track details on mobile</td>
+    <td align="center">Full Songlink page: artwork, all platforms, Track details, and Track insights on desktop</td>
+    <td align="center">Full Songlink page: artwork, all platforms, Track details, and Track insights on mobile</td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="screenshots/songlink-track-insights-mobile-iphone-18-pro-max.png" alt="SPNKDL Songlink Track insights section on mobile showing key, tempo, time, popularity, and audio feature bars" width="30%" />
-</p>
-<p align="center">Track insights on mobile</p>
 
 ## Features
 
