@@ -34,6 +34,12 @@
   <a href="https://spnkdl.qd.je/songlink/?utm_source=github&utm_medium=repo&utm_campaign=songlink"><strong>Try SPNKDL Songlink</strong></a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=songlink">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/spotify-downloader/?utm_source=github&utm_medium=repo&utm_campaign=songlink">SPNKDL Spotify Downloader</a>
 </p>
 
+## Showcase
+
+<a href="assets/spnkdl-showcase.mp4"><img src="assets/spnkdl-showcase-poster.png" alt="Watch the SPNKDL 30-second showcase video" width="100%" /></a>
+
+▶️ **[Watch the 30-second showcase video](assets/spnkdl-showcase.mp4)** — Watch Songlink in action alongside YouTube Downloader and Spotify Downloader in one 30-second tour.
+
 ## About SPNKDL Songlink
 
 Hi, I'm the developer behind SPNKDL. I built SPNKDL Songlink as a simple way to solve a frustrating problem: sharing a song with someone who uses a different music streaming service.
