@@ -36,6 +36,12 @@
 
 ## Showcase
 
+### SPNKDL demo
+
+https://github.com/user-attachments/assets/d08fcdc6-23ce-4968-a492-391ac680127b
+
+### Full SPNKDL showcase
+
 <img src="assets/spnkdl-showcase-poster.png" alt="SPNKDL 30-second showcase video" width="100%" />
 
 https://github.com/user-attachments/assets/6ebd0ad2-ebb8-4c1b-8199-865dac2f5808
